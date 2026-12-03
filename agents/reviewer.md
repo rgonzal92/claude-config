@@ -2,7 +2,7 @@
 name: reviewer
 description: Read-only reviewer for one axis of a code review, such as a code-review skill's Standards or Spec sub-agent. Use for every review sub-agent a skill or the user asks for.
 tools: Bash, Read, Grep, Glob, WebFetch, WebSearch, ToolSearch
-model: fable
+model: sonnet
 effort: high
 ---
 

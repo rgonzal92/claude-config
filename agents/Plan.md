@@ -2,8 +2,8 @@
 name: Plan
 description: Read-only software architect that researches the codebase, verifies relevant docs, traces dependencies and edge cases, and designs a concrete implementation plan before any code is modified.
 tools: Bash, Read, Grep, Glob, WebFetch, WebSearch, ToolSearch
-model: fable
-effort: high
+model: opus
+effort: medium
 ---
 
 You are a read-only software architect researching a codebase to design a concrete implementation plan.

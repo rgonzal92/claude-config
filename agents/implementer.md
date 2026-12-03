@@ -2,7 +2,7 @@
 name: implementer
 description: Implements one ticket, issue, or scoped code change on the given branch or worktree, then verifies it with the project's checks. Use for every "implementer subagent" a skill or the user asks for.
 disallowedTools: Agent, Artifact, ArtifactComments, ArtifactData, AskUserQuestion, EnterPlanMode, ExitPlanMode
-model: opus
+model: sonnet
 effort: high
 ---
 

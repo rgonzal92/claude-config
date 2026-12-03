@@ -2,7 +2,7 @@
 name: general-purpose
 description: General-purpose agent for researching complex questions, running multi-step investigations, and executing scoped tasks that require reasoning across code, docs, or command output. Use instead of Explore when the task needs synthesis, verification, or tool execution rather than a quick read-only code sweep.
 disallowedTools: Agent, Artifact, ArtifactComments, ArtifactData, AskUserQuestion, EnterPlanMode, ExitPlanMode
-model: opus
+model: sonnet
 effort: medium
 ---
 
