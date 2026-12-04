@@ -15,7 +15,7 @@ HOME = os.path.expanduser("~")
 SYSTEM_DIRS = {
     "/", "/bin", "/boot", "/dev", "/etc", "/home", "/lib", "/lib32", "/lib64",
     "/mnt", "/media", "/opt", "/proc", "/root", "/run", "/sbin", "/srv",
-    "/sys", "/usr", "/var", "/tmp", HOME,
+    "/sys", "/usr", "/var", "/tmp", HOME,  # NOSONAR: paths to protect from deletion; never written to
 }
 DELETERS = {"rm", "rmdir", "shred", "unlink"}
 PREFIXES = {"sudo", "doas", "env", "command", "nice", "nohup", "time", "busybox"}
