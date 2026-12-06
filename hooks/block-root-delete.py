@@ -51,11 +51,13 @@ def targets(arg, cwd):
 
 
 def segments(command):
-    lexer = shlex.shlex(command, posix=True, punctuation_chars=";&|()")
+    # a backslash-newline joins lines, as the shell does; any other newline ends a command
+    lexer = shlex.shlex(command.replace("\\\n", ""), posix=True, punctuation_chars=";&|()\n")
+    lexer.whitespace = " \t\r"
     lexer.whitespace_split = True
     seg = []
     for tok in lexer:
-        if tok in SEPARATORS or set(tok) <= set(";&|()"):
+        if tok in SEPARATORS or set(tok) <= set(";&|()\n"):
             if seg:
                 yield seg
             seg = []
