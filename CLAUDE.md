@@ -17,6 +17,7 @@
 
 - Never work on `main`/`master`. Before the first edit, create a task branch (`type/short-slug`) from the default branch; do the work inline on it.
 - Commit automatically when the task is done: stage only this task's files, review the staged diff, one commit per logical change, Conventional Commits (`type(scope): summary`), no AI attribution. If checks fail and you can't fix them, don't commit; leave the changes and report.
+- Every PR title must also follow Conventional Commits (`type(scope): summary`). Set the title explicitly when opening a PR. For one commit, reuse its subject. For multiple commits, summarize the whole change in the same format. Verify the title on GitHub and fix any mismatch before merging.
 - Then integrate, always with rebase + fast-forward (no merge commits, no squash):
   - GitHub remote: push the branch, open a PR, and watch its CI checks in the background (`gh pr checks --watch`, run in background) so the session stays usable. When they pass, run `gh pr merge --rebase --delete-branch`. If a check fails, fix failures your change caused and push again, up to 3 attempts; if checks still fail after that, or the cause is outside your change, leave the PR open and report. A PR with no checks configured can merge. If the session ends first, the PR stays open.
   - Other remote: push the branch and stop; the user merges after their CI runs.
